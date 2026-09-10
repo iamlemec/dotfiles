@@ -111,16 +111,16 @@ hl.config({
             gradients = true,
 
             gradient_rounding = 5,
-            gradient_round_only_edges = true,
+            gradient_round_only_edges = false,
 
-            indicator_height = 3,
+            indicator_height = 4,
             indicator_gap = 0,
             rounding = 5,
             round_only_edges = false,
             round_only_outer = true,
 
             text_padding = 10,
-            unfocused_opacity = 0.8,
+            unfocused_opacity = 0.85,
             font_weight_active = "normal",
             font_weight_inactive = "normal",
             text_color_inactive = "rgba(ffffffaa)",
@@ -131,12 +131,15 @@ hl.config({
             keep_upper_gap = false,
 
             col = {
-                active = "rgba(1e88e5cc)",
-                inactive = "rgba(888888aa)",
-                locked_active = "rgba(ff0d57cc)",
-                locked_inactive = "rgba(888888aa)",
+                -- unlocked colors
+                active = "rgba(7c7f85c9)",
+                inactive = "rgba(484c56ba)",
                 indicator_active = "rgba(ffffffdd)",
                 indicator_inactive = "rgba(aaaaaaaa)",
+
+                -- locked colors
+                locked_active = "rgba(8c6f75cf)",
+                locked_inactive = "rgba(484c56ba)",
                 indicator_locked_active = "rgba(ffffffdd)",
                 indicator_locked_inactive = "rgba(aaaaaaaa)",
             },
