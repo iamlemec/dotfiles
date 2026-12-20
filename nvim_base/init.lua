@@ -14,6 +14,10 @@ vim.opt.relativenumber = true
 -- set use system clipboard
 vim.opt.clipboard = "unnamedplus"
 
+-- set terminal title
+vim.opt.title = true
+vim.opt.titlestring = "%{fnamemodify(getcwd(), ':t')} — %t"
+
 -- clear search
 vim.keymap.set('n', '<Esc>', '<cmd>noh<CR>', { desc = 'Clear search highlight' })
 

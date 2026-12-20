@@ -17,7 +17,7 @@ hl.monitor({
 ---------------------
 
 local terminal = "ghostty"
-local fileManager = "thunar"
+local fileManager = "strata"
 local menu = "rofi -show drun"
 local browser = "google-chrome-stable"
 
@@ -29,7 +29,7 @@ local browser = "google-chrome-stable"
 hl.on("hyprland.start", function()
     hl.exec_cmd("fcitx5")
     hl.exec_cmd("waybar")
-    hl.exec_cmd("swaybg -i /home/doug/Pictures/sdxl/good/ornate_castle.png")
+    hl.exec_cmd("swaybg -i /home/doug/Pictures/syd_race.jpg")
     hl.exec_cmd("systemctl --user start hyprland-session.target")
 end)
 
@@ -146,6 +146,11 @@ hl.config({
         },
     },
 })
+
+-- Older groupbar-colors builds always highlight the current tab.
+if hl.get_config("group.groupbar.keep_active_when_unfocused") ~= nil then
+    hl.config({ group = { groupbar = { keep_active_when_unfocused = true } } })
+end
 
 hl.curve("myBezier", { type = "bezier", points = { { 0.05, 0.9 }, { 0.1, 1.05 } } })
 
@@ -282,4 +287,7 @@ end)
 hl.bind(mainMod .. " + SHIFT + mouse_up", function()
     zoom(-0.5)
 end)
+
+--- Superwhisper shortcuts
+dofile("/home/doug/.config/superwhisper/shortcuts.lua")
 
