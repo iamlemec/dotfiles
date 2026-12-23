@@ -120,6 +120,16 @@ require("lazy").setup({
         })
 
         vim.lsp.enable("ts_ls")
+
+        vim.lsp.config("lua_ls", {
+          settings = {
+            Lua = {
+              diagnostics = {
+                globals = { "vim", "hl" },
+              },
+            },
+          },
+        })
       end,
       keys = {
         {
